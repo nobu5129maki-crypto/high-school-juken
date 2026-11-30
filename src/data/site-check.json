@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T01:36:11.775Z",
+  "checkedAt": "2026-11-30T02:40:01.218Z",
   "total": 1310,
   "ok": 1309,
   "results": {
@@ -498,8 +498,7 @@
     },
     "chiba-seibudai-chiba": {
       "ok": true,
-      "status": 500,
-      "note": "http-5xx-kept"
+      "status": 200
     },
     "chiba-senshu-matsudo": {
       "ok": true,
@@ -1064,8 +1063,7 @@
     },
     "gunma-maebashi-ikuei": {
       "ok": true,
-      "status": 503,
-      "note": "http-5xx-kept"
+      "status": 200
     },
     "gunma-maebashi-joshi": {
       "ok": true,
@@ -4312,8 +4310,7 @@
     },
     "shizuoka-hamamatsu-nishi": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "shizuoka-hamamatsu-nittai": {
       "ok": true,
@@ -4437,13 +4434,11 @@
     },
     "tochigi-ishibashi": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-kanuma": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-kokugakuin-tochigi": {
       "ok": true,
@@ -4451,13 +4446,11 @@
     },
     "tochigi-otawara": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-oyama": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-sakushin": {
       "ok": true,
@@ -4465,8 +4458,7 @@
     },
     "tochigi-sano": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-sano-nichidai": {
       "ok": true,
@@ -4474,8 +4466,7 @@
     },
     "tochigi-tochigi": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-utanf": {
       "ok": true,
@@ -4483,33 +4474,27 @@
     },
     "tochigi-utsunomiya": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-utsunomiya-chuo": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-utsunomiya-joshi": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-utsunomiya-kita": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-utsunomiya-kogyo": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tochigi-utsunomiya-shogyo": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tokushima-bunri": {
       "ok": true,
@@ -4549,8 +4534,7 @@
     },
     "tokushima-shiritsu": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "tokushima-shogyo": {
       "ok": true,
