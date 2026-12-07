@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T02:40:01.218Z",
+  "checkedAt": "2026-12-07T02:29:09.683Z",
   "total": 1310,
   "ok": 1309,
   "results": {
@@ -598,7 +598,8 @@
     },
     "ehime-matsuyama-kita": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "ehime-matsuyama-kogyo": {
       "ok": true,
@@ -1184,7 +1185,8 @@
     },
     "hiroshima-kokusai-gakuin": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "hiroshima-kokutaiji": {
       "ok": true,
@@ -2393,7 +2395,8 @@
     },
     "kanagawa-toin": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "kanagawa-tokai-sagami": {
       "ok": true,
@@ -2906,23 +2909,28 @@
     },
     "miyazaki-kita": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-kobayashi": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-kogyo": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-minami": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-miyakonojo-izumigaoka": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-miyakonojo-nishi": {
       "ok": true,
@@ -2934,7 +2942,8 @@
     },
     "miyazaki-nishi": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-nissho-gakuen": {
       "ok": true,
@@ -2943,7 +2952,8 @@
     },
     "miyazaki-nobeoka": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "miyazaki-nobeoka-seiun": {
       "ok": true,
@@ -3118,7 +3128,8 @@
     },
     "nagasaki-shogyo": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "tls-chain"
     },
     "nagasaki-soseikan": {
       "ok": true,
@@ -3602,7 +3613,8 @@
     },
     "osaka-jogakuin": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "osaka-josho": {
       "ok": true,
@@ -3699,8 +3711,7 @@
     },
     "osaka-naniwa": {
       "ok": true,
-      "status": 503,
-      "note": "http-5xx-kept"
+      "status": 200
     },
     "osaka-neyagawa": {
       "ok": true,
@@ -3740,8 +3751,7 @@
     },
     "osaka-sandai": {
       "ok": true,
-      "status": 0,
-      "note": "timeout-kept"
+      "status": 200
     },
     "osaka-seifu": {
       "ok": true,
@@ -4034,7 +4044,8 @@
     },
     "saitama-omiya-kita": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "saitama-rikkyo-niiza": {
       "ok": true,
@@ -4074,7 +4085,8 @@
     },
     "saitama-shiritsu-urawa": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "saitama-shochi-fukaya": {
       "ok": true,
@@ -4250,7 +4262,8 @@
     },
     "shimane-matsue-shogyo": {
       "ok": true,
-      "status": 200
+      "status": 0,
+      "note": "timeout-kept"
     },
     "shimane-oda": {
       "ok": true,
@@ -4330,7 +4343,7 @@
     },
     "shizuoka-iwata-higashi": {
       "ok": true,
-      "status": 403
+      "status": 200
     },
     "shizuoka-iwata-minami": {
       "ok": true,
@@ -5182,7 +5195,8 @@
     },
     "yamagata-yonezawa-kojokan": {
       "ok": true,
-      "status": 403
+      "status": 0,
+      "note": "timeout-kept"
     },
     "yamaguchi-chuo": {
       "ok": true,
